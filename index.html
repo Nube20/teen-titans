@@ -10,55 +10,33 @@
     <link rel="icon" type="images/jpg" href="/images/robin.jpg">
     <meta name="description" content="Página de los Teen Titans">
 
-    <style>
-        body {
-            background-color: rgb(67, 149, 204);
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css"
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
-<h1>Teen Titans</h1>
+<body>
+    <h1>Teen Titans</h1>
 
-<ul>
-    <h3>Integrantes</h3>
-    <li class="list-item">Robin</li>
-        <img 
-        alt="Imagen de Robin"
-        title="Robin"
-        width="200"
-        height="200"
-        src="/images/robin.jpg">
+<div class="carrusel">
+    <button onclick="anterior()" class="btn">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
 
-        <p>Líder del equipo de los Jovenes Titanes</p>
+    <div class="contenido">
+        <img id="imagenCarrusel" src="/images/robin.jpg" width="300">
 
-    <li class="list-item">Starfire</li>
-        <img 
-        alt="Imagen de Starfire" 
-        title="Starfire" 
-        width="200" 
-        height="200" 
-        src="/images/starfire.jpg">
-    <li class="list-item">Chico Bestia</li>
-        <img 
-        alt="Imagen de Chico Bestia"
-        title="Chico Bestia"
-        width="200"
-        height="200"
-        src="/images/chicobestia.jpg">
-    <li class="list-item">Cyborg</li>
-        <img 
-        alt="Imagen de Cyborg"
-        title="Cyborg"
-        width="200"
-        height="200"
-        src="/images/cyborg.jpg">
-    <li class="list-item">Raven</li>
-        <img 
-        alt="Imagen de Raven"
-        title="Raven"
-        width="200"
-        height="200"
-        src="/images/raven.jpg">
-</ul>
+        <h2 id="nombrePersonaje">Robin</h2>
+        <p id="descripcionPersonaje">Líder del equipo de los Jóvenes Titanes</p>
+    </div>
+
+    <button onclick="siguiente()" class="btn">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+</div>
+
+    <script src="scripts.js"></script>
+
+</body>
+
 </html>
